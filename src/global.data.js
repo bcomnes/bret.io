@@ -187,16 +187,20 @@ export default async function globalData ({ pages, previousState, changes, setSt
     }
   }
 
-  const blogPosts = [...entries.values()]
-    .flatMap(entry => entry.blogPost ? [entry.blogPost] : [])
-    .sort((a, b) => b.publishDate.localeCompare(a.publishDate))
+  const blogEntries = [...entries]
+    .flatMap(([sourceId, entry]) => entry.blogPost ? [{ sourceId, entry, post: entry.blogPost }] : [])
+    .sort((a, b) => b.post.publishDate.localeCompare(a.post.publishDate))
+  const blogPosts = blogEntries.map(({ post }) => post)
   const blogIndexes = collectBlogIndexes(blogPosts)
   const redirects = collectRedirects(entries)
-  const feedPosts = await pMap(blogPosts.slice(0, 10), async post => {
-    const sourceId = [...entries].find(([, entry]) => entry.blogPost?.path === post.path)?.[0]
-    const entry = sourceId ? entries.get(sourceId) : undefined
-    const page = sourceId ? pagesBySourceId.get(sourceId) : undefined
-    if (!entry || !page) throw new Error(`Unable to render feed post "${post.path}"`)
+  const feedEntries = blogEntries.slice(0, 10)
+  const feedSourceIds = new Set(feedEntries.map(({ sourceId }) => sourceId))
+  for (const [sourceId, entry] of entries) {
+    if (!feedSourceIds.has(sourceId)) delete entry.feedPost
+  }
+  const feedPosts = await pMap(feedEntries, async ({ sourceId, entry, post }) => {
+    const page = pagesBySourceId.get(sourceId)
+    if (!page) throw new Error(`Unable to render feed post "${post.path}"`)
     if (!entry.feedPost || changedSourceIds.has(sourceId)) {
       entry.feedPost = { ...post, contentHtml: String(await page.renderInnerPage()) }
     }

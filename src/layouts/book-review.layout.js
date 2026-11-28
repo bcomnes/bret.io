@@ -49,7 +49,7 @@ export default function bookReviewLayout (args) {
         <li>
             <span itemprop="name">${vars.book?.title}</span>
             ${' by '}
-            <span itemprop="author" itemtype="https://schema.org/Person">
+            <span itemprop="author" itemscope itemtype="https://schema.org/Person">
               ${vars.book?.author}
             </span>
         </li>
@@ -73,7 +73,7 @@ export default function bookReviewLayout (args) {
         </li>
         <li>${'Look up with:'}
           <ul>
-            ${Object.entries(vars.book?.reference).map(
+            ${Object.entries(vars.book?.reference ?? {}).map(
               ([name, link]) => html`<li><a href="${link}">${name}</a></li>`
             )}
           </ul>
@@ -86,7 +86,7 @@ export default function bookReviewLayout (args) {
         </li>
         <li>
           ${'Publisher: '}
-          <span itemprop="publisher" itemtype="https://schema.org/Organization">
+          <span itemprop="publisher" itemscope itemtype="https://schema.org/Organization">
             ${vars.book?.publisher}
           </span>
         </li>
