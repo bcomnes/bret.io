@@ -1,0 +1,232 @@
+media:
+  - name: blog-media
+    label: Blog media
+    icon: Image01
+    input: src/blog
+    output: /blog
+    categories: [image, video, audio]
+  - name: portfolio-img
+    label: Portfolio images
+    icon: FolderLibrary
+    input: src/portfolio-img
+    output: /portfolio-img
+    categories: [image]
+  - name: resume-img
+    label: Resume images
+    icon: File01
+    input: src/resume/img
+    output: /resume/img
+    categories: [image]
+  - name: site-assets
+    label: Site assets
+    icon: Image02
+    input: src/globals/static
+    output: /globals/static
+    categories: [image]
+
+content:
+  - name: blog
+    label: Blog posts
+    icon: News01
+    type: collection
+    path: src/blog
+    filename: '/{year}/{primary}/README.md'
+    large: true
+    create:
+      label: New blog post
+    view:
+      layout: tree
+      node:
+        filename: README.md
+        hideDirs: nodes
+      fields: [title, publishDate, layout, published]
+      primary: title
+      sort: [publishDate, title]
+      search: [title, description, tags]
+      default:
+        sort: publishDate
+        order: desc
+    fields:
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: subtitle
+        label: Subtitle
+        type: string
+      - name: layout
+        label: Layout
+        type: select
+        default: article
+        options:
+          values:
+            - value: article
+              label: Article
+            - value: book-review
+              label: Book review
+      - name: publishDate
+        label: Publish date
+        type: date
+        options:
+          time: true
+          format: "yyyy-MM-dd'T'HH:mm:ss'Z'"
+      - name: updatedDate
+        label: Updated date
+        type: date
+        default: ''
+        options:
+          time: true
+          format: "yyyy-MM-dd'T'HH:mm:ss'Z'"
+      - name: readDate
+        label: Read date
+        description: Used for book reviews.
+        type: date
+        default: ''
+        options:
+          time: true
+          format: "yyyy-MM-dd'T'HH:mm:ss'Z'"
+      - name: description
+        label: Description
+        description: Meta description and social preview text.
+        type: text
+      - name: image
+        label: Social preview image
+        description: Open Graph / Twitter card image. Navigate to the post's folder (e.g. 2026/<slug>/img) to co-locate uploads.
+        type: image
+        options:
+          media: blog-media
+      - name: tags
+        label: Tags
+        type: string
+        list: true
+      - name: serif
+        label: Serif font
+        type: boolean
+        default: false
+      - name: handlebars
+        label: Enable Handlebars
+        description: Keep off unless this post uses Handlebars templates.
+        type: boolean
+        default: false
+      - name: published
+        label: Published
+        description: Turn off to mark as a draft (or rename the file to README.draft.md).
+        type: boolean
+        default: true
+      - name: noindex
+        label: Exclude from search engines
+        type: boolean
+      - name: redirectFrom
+        label: Redirect from
+        description: Same-origin URL paths starting with / (e.g. /old-path/).
+        type: string
+        list: true
+        pattern:
+          regex: '^/(?!/).*$'
+          message: Must be a same-origin path starting with a single /
+      - name: book
+        label: Book details
+        description: Used when layout is set to Book review.
+        type: object
+        fields:
+          - name: title
+            label: Book title
+            type: string
+          - name: author
+            label: Author
+            type: string
+          - name: publisher
+            label: Publisher
+            type: string
+          - name: publishDate
+            label: Publication date
+            type: string
+          - name: ISBN
+            label: ISBN
+            type: string
+          - name: ISBN13
+            label: ISBN-13
+            type: string
+          - name: OCLC
+            label: OCLC
+            type: string
+          - name: reference
+            label: Reference links
+            type: object
+            fields:
+              - name: amazon
+                label: Amazon URL
+                type: string
+              - name: worldcat
+                label: WorldCat URL
+                type: string
+      - name: review
+        label: Review
+        description: Used when layout is set to Book review.
+        type: object
+        fields:
+          - name: rating
+            label: Rating (1–5)
+            type: number
+            options:
+              min: 1
+              max: 5
+      - name: body
+        label: Body
+        type: rich-text
+        options:
+          media: blog-media
+
+  - name: pages
+    label: Pages
+    type: group
+    items:
+      - name: resume
+        label: Résumé
+        icon: File01
+        type: file
+        path: src/resume/README.md
+        operations:
+          delete: false
+        fields:
+          - name: title
+            label: Title
+            type: string
+            required: true
+          - name: description
+            label: Description
+            type: text
+          - name: serif
+            label: Serif font
+            type: boolean
+            default: true
+          - name: redirectFrom
+            label: Redirect from
+            type: string
+            list: true
+            pattern:
+              regex: '^/(?!/).*$'
+              message: Must be a same-origin path starting with a single /
+          - name: body
+            label: Body
+            type: rich-text
+            options:
+              media: resume-img
+      - name: about
+        label: About
+        icon: InformationCircle
+        type: file
+        path: src/about/README.md
+        operations:
+          delete: false
+      - name: home
+        label: Homepage
+        icon: Home01
+        type: file
+        path: src/page.html
+        operations:
+          delete: false
+
+settings:
+  content:
+    merge: true
