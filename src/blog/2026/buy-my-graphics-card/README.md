@@ -12,4 +12,4 @@ I'm selling my graphics card from my [You can just build a Steam Machine](../../
 
 [GIGABYTE Radeon RX 7700 XT GAMING OC 12GB GDDR6 Graphics Card](https://www.ebay.com/itm/298164483067)
 
-I ended up upgrading to a 9070xt for better 4k performance on the large TV, will post more details later, but in the meantime, you can buy the card on ebay!
+I upgraded to a Radeon RX 9070 XT for better 4K performance on the TV. I wrote up the swap in [You can just upgrade your (DIY) Steam Machine](../you-can-just-upgrade-your-diy-steam-machine/).
