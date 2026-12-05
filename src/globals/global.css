@@ -4,6 +4,9 @@
 @import 'mine.css/dist/layout.css';
 @import 'fragmentions/fragmention.css';
 @import '#components/top-nav-bar/index.css';
+@import 'markdown-it-github-alerts/styles/github-base.css' layer(domstack.global);
+@import 'markdown-it-github-alerts/styles/github-colors-light.css' layer(domstack.global);
+@import 'markdown-it-github-alerts/styles/github-colors-dark-media.css' layer(domstack.global);
 
 :root {
   --font-size-body: 1.1rem;

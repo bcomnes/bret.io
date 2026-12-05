@@ -8,12 +8,15 @@ description: "Instructions and notes on installing SteamOS 3.7 on anything"
 image: img/steam-deck-recovery-new.webp
 ---
 
+> [!IMPORTANT]
+> **Update: This SteamOS 3.7 guide is out of date.** If you’re installing SteamOS today, start with Valve’s [current SteamOS download for Deck, Machine, and PC](https://store.steampowered.com/steamos/download/?ver=steamdeck) and [official installation instructions](https://help.steampowered.com/en/faqs/view/65B4-2AA3-5F37-4227). For more on what’s changed since 3.7, see [You can just upgrade your (DIY) Steam Machine](../../2026/you-can-just-upgrade-your-diy-steam-machine/).
+
 I recently [installed SteamOS 3.7 on my commodity AMD HTPC](../you-can-just-build-a-steam-machine/), and it's working great.
 Here’s my procedure and notes.
 
 ## Installing SteamOS 3.7
 
-(This will go stale quickly, but as of this writing, it works.)
+These are the original 3.7 instructions, preserved for reference.
 
 - **EDIT 3**: A [New SteamOS Home Page](https://store.steampowered.com/steamos) has been released echoing most of the information written here.
 - **EDIT 2**: [3.7 Has been released to the stable channel](https://store.steampowered.com/news/app/1675200/view/529845510803031952). Running updates on the stable channel will get you to a working state.
