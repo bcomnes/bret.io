@@ -1,0 +1,18 @@
+.stl-viewer [role='status']:empty {
+  margin: 0;
+}
+
+.stl-viewer-preview {
+  inline-size: 100%;
+  aspect-ratio: 4 / 3;
+  max-block-size: 26rem;
+  border-radius: 0.5rem;
+  overflow: clip;
+  background: color-mix(in srgb, CanvasText 8%, Canvas);
+}
+
+.stl-viewer-preview canvas {
+  display: block;
+  inline-size: 100%;
+  block-size: 100%;
+}

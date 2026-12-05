@@ -188,3 +188,4 @@ If you enjoyed this post, you might also like:
 
 - [You can just build a Steam Machine](../you-can-just-build-a-steam-machine/) — A look at building a “Steam Machine” with SteamOS
 - [It's time to install SteamOS 3.7](../its-time-to-install-steamos-3.7/) — My notes on installing SteamOS on non–Steam Deck hardware
+- [You can just upgrade your (DIY) Steam Machine](../../2026/you-can-just-upgrade-your-diy-steam-machine/) — What changed since SteamOS 3.7, plus updates to my DIY build
