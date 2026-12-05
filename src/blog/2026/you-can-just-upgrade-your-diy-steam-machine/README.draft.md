@@ -17,7 +17,7 @@ If you’re starting fresh, use Valve’s [SteamOS download for Deck, Machine, a
 
 ## Graphics card upgrade
 
-I swapped the original GIGABYTE Radeon RX 7700 XT for an [ASUS Prime Radeon RX 9070 XT OC Edition (16 GB GDDR6)](https://link.amazon/B0cvC6wWx), a 2.5-slot card. The rest of the build lives in the same Fractal Ridge, so fitting the new card and sorting out the fans were part of the upgrade. I listed the old 7700 XT in [Buy my graphics card](../buy-my-graphics-card/).
+I swapped the original GIGABYTE Radeon RX 7700 XT for an [ASUS Prime Radeon RX 9070 XT OC Edition (16 GB GDDR6)](https://link.amazon/B0cvC6wWx), a 2.5-slot card. I paid $719.99 on 2025-08-05. The rest of the build lives in the same Fractal Ridge, so fitting the new card and sorting out the fans were part of the upgrade. I listed the old 7700 XT in [Buy my graphics card](../buy-my-graphics-card/).
 
 For the new GPU power cables, I used [MODDIY Ultra Soft Silicone 8-pin PCIe cables for Corsair Type 5 PSUs](https://www.moddiy.com/products/6747/Ultra-Soft-Silicone-Wire-8-Pin-PCIE-GPU-Power-Cable-for-Corsair-Type-5.html).
 
@@ -99,6 +99,15 @@ I used [Noctua NF-A6x15 PWM fans](https://www.amazon.com/dp/B0DJNX4CX4) for this
   <div class="stl-viewer-preview" hidden></div>
   <p role="status"></p>
 </div>
+
+## A second 2 TB SSD
+
+I added a second [WD_BLACK SN850X 2 TB NVMe SSD (WDS200T2X0E)](https://link.amazon/B03cbVRx6), bringing the build to 4 TB of storage. I paid $149.99 on 2025-07-17. It’s an M.2 2280 drive rated for up to 7,300 MB/s reads and 6,300 MB/s writes.
+
+SteamOS didn’t automatically mount the second internal NVMe drive on this build, so I adapted [scawp’s Steam Deck Mount External Drive](https://github.com/scawp/Steam-Deck.Mount-External-Drive) into [Steam Deck NVMe Auto Mount](https://github.com/bcomnes/Steam-Deck.Mount-NVMe-Drive). Despite the name, I made it for this DIY Steam Machine.
+
+- **Upstream replaces Valve’s automount rule.** It handles USB and SD storage, plus some extra partitions on the Deck’s primary NVMe drive.
+- **My version adds a separate rule for secondary NVMe drives.** It mounts the second SSD at boot without touching the primary drive or taking over USB and SD mounting from SteamOS. Like upstream, it doesn’t need an `/etc/fstab` entry. The installer also registers its system files to be preserved across SteamOS updates.
 
 ## The new Steam Controller
 
