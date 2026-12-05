@@ -57,6 +57,7 @@
     "gravatar-favicons": "^3.0.2",
     "highlight.js": "^11.0.1",
     "jsonfeed-to-atom": "^1.2.4",
+    "markdown-it-github-alerts": "^1.0.1",
     "markdownlint-cli": "^0.50.0",
     "masonry-layout": "^4.2.2",
     "mine.css": "^11.0.14",

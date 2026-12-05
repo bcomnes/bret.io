@@ -8,6 +8,9 @@ description: "I built a Steam Machine and so can you!"
 image: img/thumbs/home-day@1x.webp
 ---
 
+> [!NOTE]
+> **Update: I’ve upgraded this build.** See [You can just upgrade your (DIY) Steam Machine](../../2026/you-can-just-upgrade-your-diy-steam-machine/) for the new GPU, fan bracket, Steam Controller, and SteamOS updates.
+
 I built a ["Steam Machine"](https://en.wikipedia.org/wiki/Steam_Machine_(computer)) in 2024.
 I've run it for 8 months, and I'm really happy with it!
 I hope that after reading this, you’ll be encouraged to build one too!
