@@ -1,3 +1,7 @@
+import * as THREE from 'three'
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js'
+import { STLLoader } from 'three/addons/loaders/STLLoader.js'
+
 /** @param {ParentNode} [root] */
 export function initStlViewers (root = document) {
   for (const viewer of root.querySelectorAll('.stl-viewer[data-model]')) {
@@ -18,12 +22,6 @@ export function initStlViewers (root = document) {
 
 /** @param {HTMLElement} container @param {string} url @param {string} label */
 async function showModel (container, url, label) {
-  const [THREE, { OrbitControls }, { STLLoader }] = await Promise.all([
-    import('three'),
-    import('three/addons/controls/OrbitControls.js'),
-    import('three/addons/loaders/STLLoader.js'),
-  ])
-
   const geometry = await new STLLoader().loadAsync(url)
   geometry.center()
   geometry.computeBoundingSphere()

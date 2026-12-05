@@ -113,6 +113,8 @@ SteamOS didn’t automatically mount the second internal NVMe drive on this buil
 
 In the original build I had a whole section about trying to get Steam Deck–style controls on the couch. The original Steam Controller and the DualSense Edge each got part of the way there. Valve’s [new Steam Controller](https://store.steampowered.com/hardware/steamcontroller) brings the pieces I was looking for together in one controller: two trackpads, gyro, and rear buttons.
 
+I use the [Laser Bear Steam Controller Docking Stand](https://www.laserbear.net/products/steam-controller-2026-docking-stand) with it.
+
 <figure class="borderless">
   <a class="imageSwipe" href="./img/IMG_4845.webp" data-pswp-width="3024" data-pswp-height="4032" target="_blank">
     <img loading="lazy" src="./img/IMG_4845.webp" width="3024" height="4032" alt="Steam Controller and its box on a desk">
