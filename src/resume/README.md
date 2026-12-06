@@ -234,24 +234,6 @@ Professional software engineer experienced in product development, platform engi
 
 <div class="resume-tech"><span class="resume-tech-label">Tech</span><ul class="lang-list"><li class="lang python">Python</li><li class="lang django">Django</li><li class="lang linux">CentOS</li><li class="lang cluster">ROCKS cluster</li><li class="lang sh">Bash</li><li class="lang arduino">Arduino</li><li class="lang fpga">FPGA</li><li class="lang labview">LabVIEW</li><li class="lang solidworks">SolidWorks</li></ul></div>
 
-<h2 class="job-heading">
-  <span class="job-employer">
-    <a class="job-logo" id="wiley" href="#wiley">
-      <img class="dark-icon" height="32" width="32" src="img/wiley.svg" alt="Wiley logo">
-    </a>
-    <a href="https://www.wiley.com/en-us">Wiley</a>
-  </span>
-  <small class="job-dates">2012</small>
-</h2>
-
-<h3 class="job-role">
-  <span>Textbook Development Consultant</span>
-  <small class="job-dates">2012</small>
-</h3>
-
-- Developed interactive figures and demos for an interactive calculus textbook published by Wiley Publishing.
-
-<div class="resume-tech"><span class="resume-tech-label">Tech</span><ul class="lang-list"><li class="lang html">HTML</li><li class="lang js">JavaScript</li><li class="lang css">CSS</li></ul></div>
 
 <h2 class="job-heading">
   <span class="job-employer">
