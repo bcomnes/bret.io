@@ -1,5 +1,5 @@
-.stl-viewer [role='status']:empty {
-  margin: 0;
+.stl-viewer {
+  inline-size: 100%;
 }
 
 .stl-viewer-preview {
