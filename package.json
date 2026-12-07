@@ -44,7 +44,7 @@
   },
   "homepage": "https://github.com/bcomnes/bret.io#readme",
   "devDependencies": {
-    "@domstack/static": "12.4.0",
+    "@domstack/static": "12.5.0",
     "@playwright/test": "^1.65.1",
     "@types/masonry-layout": "^4.2.8",
     "@types/three": "^0.187.0",
