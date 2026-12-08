@@ -6,14 +6,13 @@ publishDate: "2026-12-05T17:08:32.954Z"
 image: img/og.webp
 ---
 
-In 2024, I [built a Steam Machine](../../2025/you-can-just-build-a-steam-machine/) before Valve announced the actual [Steam Machine](https://store.steampowered.com/hardware/steammachine).
-It was a bit of a gamble at the time, hardware compatibility being the major question.
+In 2024, I [built a Steam Machine](../../2025/you-can-just-build-a-steam-machine/) a few years before Valve announced the actual [Steam Machine](https://store.steampowered.com/hardware/steammachine).
+It was a bit of a gamble at the time, hardware / software compatibility being the major question.
 But it was also clear the AI bubble wasn't slowing down anytime soon, and that hardware prices were beginning so creep up and up every month, so it seemed like a last chance to get a decent gaming pc before it became completely unaffordable.
 
 I'm happy (but sad about the prices) to say I was correct on both bets!
 
 This blogpost is a (tardy at this point) update on the build, what I've done with it since along with a few additional reflections on the significant announcements that happened since then.
-
 
 ## I added a second NVMe
 
@@ -25,15 +24,17 @@ I added a second 2 TB drive, bringing the build to 4 TB of storage.
   <a class="imageSwipe" href="./img/sn850x.webp" data-pswp-width="1500" data-pswp-height="475" target="_blank">
     <img loading="lazy" src="./img/sn850x.webp" width="1500" height="475" alt="WD_BLACK SN850X 2 TB M.2 NVMe SSD">
   </a>
+  <figcaption>Can never have enough storage!</figcaption>
 </figure>
 
 ### I wrote an auto-mounter
 
-SteamOS didn’t automatically mount the second internal NVMe drive on this build, so I adapted [scawp’s Steam Deck Mount External Drive](https://github.com/scawp/Steam-Deck.Mount-External-Drive) into [Steam Deck NVMe Auto Mount](https://github.com/bcomnes/Steam-Deck.Mount-NVMe-Drive). Despite the name, I made it for this DIY Steam Machine.
+SteamOS didn’t automatically mount the second internal NVMe drive on this build (because Steam Decks don't have a second NVMe drive), so I adapted [scawp’s Steam Deck Mount External Drive](https://github.com/scawp/Steam-Deck.Mount-External-Drive) into [Steam Deck NVMe Auto Mount](https://github.com/bcomnes/Steam-Deck.Mount-NVMe-Drive). Despite the name, I made it for this DIY Steam Machine.
 
 - **scawp's replaces Valve’s automount rule.** It handles USB and SD storage, plus some extra partitions on the Deck’s primary NVMe drive.
 - **My version adds a separate rule for secondary NVMe drives.** It mounts the second SSD at boot without touching the primary drive or taking over USB and SD mounting from SteamOS. Like upstream, it doesn’t need an `/etc/fstab` entry. The installer also registers its system files to be preserved across SteamOS updates.
 
+Same concept, slightly cleaner implementation according to my preferences. 
 Other than the occasional quirk, this has worked flawlessly.
 
 ## I upgraded the GPU
@@ -50,6 +51,9 @@ Additionally, many Unreal engine games couldn't quite run full settings at 4k on
   </a>
 </figure>
 
+The 9070 XT is still no nvidia 5090, but for the price it really hits the sweet spot for 4K. 
+Definitely happy with the upgrade.
+
 ### How it used to work in the Fractal Ridge
 
 The old RX 7700 XT had recessed power connectors, so the plugs and cables could tuck into the card’s profile. There was also room to keep all three original fans in the Ridge’s top bracket. Here’s what that looked like before the swap.
@@ -59,7 +63,7 @@ The old RX 7700 XT had recessed power connectors, so the plugs and cables could 
     <a class="imageSwipe" href="./img/IMG_1787.webp" data-pswp-width="3024" data-pswp-height="4032" target="_blank">
       <img loading="lazy" src="./img/IMG_1787.webp" width="3024" height="4032" alt="Original Radeon RX 7700 XT installed in the Fractal Ridge with power cables tucked into its recessed connectors">
     </a>
-    <figcaption>The old card’s recessed power connectors gave the cables room to tuck in.</figcaption>
+    <figcaption>The old card’s recessed power connectors gave the cables room to tuck in well below the fans.</figcaption>
   </figure>
   <figure class="borderless">
     <a class="imageSwipe" href="./img/IMG_1788.webp" data-pswp-width="4032" data-pswp-height="3024" target="_blank">
@@ -72,7 +76,6 @@ The old RX 7700 XT had recessed power connectors, so the plugs and cables could 
 ### What didn’t work in the Fractal Ridge
 
 The Asus RX 9070 XT places the 3 (yes 3), GPU power connectors at the very edge of the card.
-The old card had these connectors nicely recessed.
 This pushed the cables into the area for the fan bracket, so I could no longer fit fans in the fan bracket, and it was putting quite a bit of pressure on the connectors.
 
 I tried reusing the old GPU power cables and fitting [MODDIY’s 180° U-turn PCIe power adapter with backplate](https://www.moddiy.com/products/5992/GPU-VGA-8Pin-6Pin-PCIE-U-Turn-180-Degree-Angle-Adapter-with-Backplate.html). Neither setup worked with the new card in the Ridge.
@@ -197,6 +200,7 @@ This design worked and give the angled GPU power connector plenty of room to bre
 ## The Steam Controller came out
 
 - talk about how hori-ble the horipad controller was.
+
 
 In the original build I had a whole section about trying to get Steam Deck–style controls on the couch. The original Steam Controller and the DualSense Edge each got part of the way there. Before Valve released its new controller, HORI came out with the officially licensed Wireless HORIPAD for Steam.
 
