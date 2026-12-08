@@ -22,7 +22,9 @@ I added a second 2 TB drive, bringing the build to 4 TB of storage.
 - SSD: [WD_BLACK SN850X 2 TB NVMe SSD (WDS200T2X0E)](https://link.amazon/B03cbVRx6) — $149.99 when I bought it on 2025-07-17; listed at $499.99 when I checked for this post. M.2 2280, rated for up to 7,300 MB/s reads and 6,300 MB/s writes.
 
 <figure class="borderless">
-  <img loading="lazy" src="./img/sn850x.webp" width="1500" height="475" alt="WD_BLACK SN850X 2 TB M.2 NVMe SSD">
+  <a class="imageSwipe" href="./img/sn850x.webp" data-pswp-width="1500" data-pswp-height="475" target="_blank">
+    <img loading="lazy" src="./img/sn850x.webp" width="1500" height="475" alt="WD_BLACK SN850X 2 TB M.2 NVMe SSD">
+  </a>
 </figure>
 
 ### I wrote an auto-mounter
@@ -43,7 +45,9 @@ Additionally, many Unreal engine games couldn't quite run full settings at 4k on
 - New GPU: [ASUS Prime Radeon RX 9070 XT OC Edition (16 GB GDDR6)](https://link.amazon/B0cvC6wWx) — $719.99 when I bought it on 2025-08-05; listed at $1,045.00 when I checked for this post. 2.5-slot card.
 
 <figure class="borderless">
-  <img loading="lazy" src="./img/rx-9070-xt.webp" width="1500" height="666" alt="ASUS Prime Radeon RX 9070 XT OC Edition graphics card">
+  <a class="imageSwipe" href="./img/rx-9070-xt.webp" data-pswp-width="1500" data-pswp-height="666" target="_blank">
+    <img loading="lazy" src="./img/rx-9070-xt.webp" width="1500" height="666" alt="ASUS Prime Radeon RX 9070 XT OC Edition graphics card">
+  </a>
 </figure>
 
 ### How it used to work in the Fractal Ridge
@@ -193,7 +197,6 @@ This design worked and give the angled GPU power connector plenty of room to bre
 ## The Steam Controller came out
 
 - talk about how hori-ble the horipad controller was.
-- picutre of the laser bear stand
 
 In the original build I had a whole section about trying to get Steam Deck–style controls on the couch. The original Steam Controller and the DualSense Edge each got part of the way there. Before Valve released its new controller, HORI came out with the officially licensed Wireless HORIPAD for Steam.
 
@@ -209,7 +212,7 @@ In the original build I had a whole section about trying to get Steam Deck–sty
 Valve’s new Steam Controller brings the pieces I was looking for together in one controller: two trackpads, gyro, and rear buttons.
 
 - Controller: [Valve’s new Steam Controller](https://store.steampowered.com/hardware/steamcontroller).
-- Dock: [Laser Bear Steam Controller Docking Stand](https://www.laserbear.net/products/steam-controller-2026-docking-stand).
+- Dock: [Laser Bear Steam Controller Docking Stand](https://www.laserbear.net/products/steam-controller-2026-docking-stand?variant=47928894849236).
 
 <div class="figure-grid">
   <figure class="borderless">
@@ -217,6 +220,12 @@ Valve’s new Steam Controller brings the pieces I was looking for together in o
       <img loading="lazy" src="./img/IMG_4845.webp" width="3024" height="4032" alt="Steam Controller and its box on a desk">
     </a>
     <figcaption>Valve’s new Steam Controller.</figcaption>
+  </figure>
+  <figure class="borderless">
+    <a class="imageSwipe" href="./img/laser-bear-steam-controller-stand.webp" data-pswp-width="2000" data-pswp-height="915" target="_blank">
+      <img loading="lazy" src="./img/laser-bear-steam-controller-stand.webp" width="2000" height="915" alt="Steam Controller on an orange Laser Bear docking stand next to a Steam Deck">
+    </a>
+    <figcaption>The Laser Bear docking stand holds the Steam Controller upright.</figcaption>
   </figure>
 </div>
 

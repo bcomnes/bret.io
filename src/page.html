@@ -101,6 +101,17 @@
         <li class="lang twitter">Follow <a href="https://twitter.com/hifiwi_fi">@hifiwi_fi</a> on twitter</li>
       </ul>
     </div>
+    {{#with data.steamMachineUpgrade}}
+    <div>
+      <h3 id="steam-machine-upgrade"><a href="{{url}}">{{title}}</a>{{#if draft}} <span class="draft-badge">Draft</span>{{/if}}</h3>
+      <figure>
+        <a href="{{url}}">
+          <img loading="auto" src="{{url}}img/og.webp" width="1200" height="630" alt="Two Noctua fans and an ARCTIC fan mounted in the Steam Machine's fan bracket">
+        </a>
+        <figcaption>What changed in my DIY Steam Machine: a second SSD, a Radeon RX 9070 XT, and a custom fan mount.</figcaption>
+      </figure>
+    </div>
+    {{/with}}
     <div>
       <h3 id="steam-machine"><a href="/blog/2025/you-can-just-build-a-steam-machine/">You can just build a Steam Machine</a></h3>
       <figure>
