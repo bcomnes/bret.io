@@ -1,2 +1,19 @@
 @import 'photoswipe/style.css';
 @import 'photoswipe-dynamic-caption-plugin/photoswipe-dynamic-caption-plugin.css';
+
+.pswp-video-slide video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: 0;
+}
+
+.pswp__dynamic-caption a {
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+.pswp__dynamic-caption a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
