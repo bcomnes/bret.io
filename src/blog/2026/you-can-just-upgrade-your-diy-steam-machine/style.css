@@ -1,3 +1,18 @@
 @import '#lib/photo-gallery/lightbox.css';
 @import '#lib/masonry/style.css';
 @import '#lib/stl-viewer/style.css';
+
+.full-width-photo {
+  /* Keep the caption from shrinking with an unloaded image in a fit-content figure. */
+  inline-size: 100%;
+}
+
+.full-width-photo > a,
+.full-width-photo img {
+  display: block;
+}
+
+.full-width-photo img {
+  inline-size: 100%;
+  block-size: auto;
+}
