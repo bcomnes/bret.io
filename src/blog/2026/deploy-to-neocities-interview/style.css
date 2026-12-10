@@ -1,0 +1,16 @@
+.interview-logo {
+  display: block;
+  max-inline-size: min(100%, 36rem);
+  height: auto;
+  margin: 0 auto 1.25em;
+
+  border-radius: 0.5rem;
+}
+
+.article-layout .e-content > h3 {
+  font-size: 1.25em;
+  font-weight: 700;
+  line-height: 1.35;
+  margin-block: 2.5rem 0.75rem;
+  text-wrap: wrap;
+}

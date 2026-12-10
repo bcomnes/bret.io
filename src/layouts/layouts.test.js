@@ -170,6 +170,14 @@ test('root emits matching canonical and Open Graph URLs for indexable pages', as
   }
 })
 
+test('root uses the original URL as the canonical for republished articles', async () => {
+  const canonicalUrl = 'https://publisher.example/interviews/example'
+  const output = render(await rootLayout(args({ canonicalUrl, image: 'img/cover.jpg' }, '', 'blog/example')))
+  assert.deepEqual(output.match(/<link rel="canonical"[^>]*>/g), [`<link rel="canonical" href="${canonicalUrl}">`])
+  assert.ok(output.includes(`<meta property="og:url" content="${canonicalUrl}">`))
+  assert.ok(output.includes('<meta property="og:image" content="https://bret.io/blog/example/img/cover.jpg">'))
+})
+
 test('root omits the self-canonical on noindex pages', async () => {
   const output = render(await rootLayout(args({ noindex: true })))
   assert.match(output, /<meta name="robots" content="noindex">/)

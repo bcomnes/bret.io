@@ -18,6 +18,7 @@ import { topNavBar, bottomFooterBar } from '#components/top-nav-bar/index.js'
  *  image: string,
  *  siteTwitter: string,
  *  redirectTo?: string,
+ *  canonicalUrl?: string,
  *  noindex?: boolean,
  *  published?: boolean
  * }} RootLayoutVars
@@ -36,6 +37,7 @@ export default async function rootLayout ({
     siteTwitter,
     published,
     redirectTo,
+    canonicalUrl,
     noindex
   },
   scripts,
@@ -45,6 +47,7 @@ export default async function rootLayout ({
 }) {
   const pagePath = page.path && !page.path.endsWith('.html') ? `${page.path}/` : page.path
   const resolvedURL = `${siteUrl.replace(/\/$/, '')}/${pagePath}`
+  const canonicalURL = canonicalUrl ?? resolvedURL
   return html`
 <!DOCTYPE html>
 <html lang="en" data-mine-theme="bret-io">
@@ -60,7 +63,7 @@ export default async function rootLayout ({
           <meta http-equiv="refresh" content="${`0;url=${redirectTo}`}">
           <link rel="canonical" href="${redirectTo}">
         `
-      : noindex ? null : html`<link rel="canonical" href="${resolvedURL}">`
+      : noindex ? null : html`<link rel="canonical" href="${canonicalURL}">`
     }
 
     <link rel="icon" type="image/x-icon" href="/favicons/favicon.ico">
@@ -94,7 +97,7 @@ export default async function rootLayout ({
     <meta property="og:site_name" content="${siteName}">
     <meta property="og:type" content="object">
     <meta property="og:title" content="${title ?? siteName}">
-    <meta property="og:url" content="${resolvedURL}">
+    <meta property="og:url" content="${canonicalURL}">
     <meta property="og:description" content="${description}">
 
     <link rel="alternate" title="${`${siteName} Blog (JSON Feed)`}" type="application/json" href="/feed.json">
