@@ -30,19 +30,7 @@ His movies have a sort of self-aware Wes Anderson feel without much pretension.
 Most of them are silly, entertaining, and generally well executed.
 Nothing goes to waste in these movies.
 
-## 1. [Mandibles (2020)](https://amzn.to/3TydBn4)
-
-Mandibles is about two lowlife criminals who steal a car, find a gigantic fly in the trunk, and then get mistaken for old high school friends and invited to a vacation home.
-It's silly, energetic, and youthful.
-It captures his filmmaking style without being too bizarre, while still being funny and surreal.
-Highly recommended!
-
-<figure>
-<div class="flex-video"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/7hleuhBW_lc" title="Mandibles official trailer" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
-<figcaption>Mandibles official trailer</figcaption>
-</figure>
-
-## 2. [Yannick (2023)](https://amzn.to/46UnfDA)
+## 1. [Yannick (2023)](https://amzn.to/46UnfDA)
 
 *Yannick* is about a young construction worker who attends a play called *Le Cocu*.
 The play is boring, so he stands up and interrupts the performance to tell the actors they should make it better, offering some earnest and honestly good ideas.
@@ -55,7 +43,7 @@ It ends with an incredible crescendo with a touching emotional high.
 <figcaption>Yannick official trailer</figcaption>
 </figure>
 
-## 3. [Smoking Causes Coughing (2022)](https://amzn.to/4z4bJl6)
+## 2. [Smoking Causes Coughing (2022)](https://amzn.to/4z4bJl6)
 
 This movie is about a Power Rangers-inspired, monster-fighting team, except their superpowers somehow come from the deadly chemicals in cigarettes.
 The movie is kind of a flex in filmmaking, pulling out and executing all the classic special effects, costumes, and gore.
@@ -66,7 +54,7 @@ Beyond the technical filmmaking, the story follows a series of bizarre, funny, a
 <figcaption>Smoking Causes Coughing official trailer</figcaption>
 </figure>
 
-## 4. [The Piano Accident (2025)](https://amzn.to/4xVhlx9)
+## 3. [The Piano Accident (2025)](https://amzn.to/4xVhlx9)
 
 *The Piano Accident* is a movie about influencers and journalists.
 
@@ -75,7 +63,7 @@ Beyond the technical filmmaking, the story follows a series of bizarre, funny, a
 <figcaption><a href="https://www.youtube.com/watch?v=FczpuEwxcWk">The Piano Accident / L'Accident de piano (2025) trailer</a> — My French Stories, with English subtitles</figcaption>
 </figure>
 
-## 5. [The Second Act (2024)](https://www.primevideo.com/detail/0J346LLKO6EYV049MTF9RWEIRF)
+## 4. [The Second Act (2024)](https://www.primevideo.com/detail/0J346LLKO6EYV049MTF9RWEIRF)
 
 It's a bunch of funny dialogue between a group of great French actors.
 It's set in a surreal restaurant run by a waiter who can't pour wine without spilling it.
@@ -84,6 +72,18 @@ Simple, satisfying, and worth a watch.
 <figure>
 <div class="flex-video"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/s8lLhVBMBoc" title="The Second Act trailer" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
 <figcaption>The Second Act trailer</figcaption>
+</figure>
+
+## 5. [Mandibles (2020)](https://amzn.to/3TydBn4)
+
+Mandibles is about two lowlife criminals who steal a car, find a gigantic fly in the trunk, and then get mistaken for old high school friends and invited to a vacation home.
+It's silly, energetic, and youthful.
+It captures his filmmaking style without being too bizarre, while still being funny and surreal.
+Highly recommended!
+
+<figure>
+<div class="flex-video"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/7hleuhBW_lc" title="Mandibles official trailer" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+<figcaption>Mandibles official trailer</figcaption>
 </figure>
 
 ## 6. [Keep an Eye Out! (2018)](https://amzn.to/4z3rg4H)
