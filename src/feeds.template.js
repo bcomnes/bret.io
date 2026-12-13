@@ -1,10 +1,10 @@
-import jsonfeedToAtom from 'jsonfeed-to-atom'
+import { jsonfeedToAtom } from 'jsonfeed-to-rss'
 import { parseFragment } from 'parse5'
 import { escapeAttribute } from 'entities'
 
 /** @import { DataDeps, TemplateAsyncIterator } from '@domstack/static/types.js' */
 /** @import { FeedData } from './global.data.js' */
-/** @import { JsonFeed } from 'jsonfeed-to-atom' */
+/** @import { JSONFeed } from 'jsonfeed-to-rss/types.js' */
 /** @import { DefaultTreeAdapterTypes } from 'parse5' */
 
 /**
@@ -115,18 +115,18 @@ export default async function * feedsTemplate ({
   },
   data: { feedPosts }
 }) {
-  /** @satisfies {JsonFeed} */
+  /** @satisfies {JSONFeed} */
   const jsonFeed = {
-    version: 'https://jsonfeed.org/version/1',
+    version: 'https://jsonfeed.org/version/1.1',
     title: siteName,
     home_page_url: siteUrl,
     feed_url: new URL('/feed.json', siteUrl).href,
     description,
-    author: {
+    authors: [{
       name: authorName,
       url: authorUrl,
       avatar: authorImgUrl
-    },
+    }],
     items: feedPosts.map(post => {
       const url = new URL(post.url, siteUrl).href
       return {

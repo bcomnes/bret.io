@@ -128,7 +128,7 @@ test('builds homepage, feeds, sitemap, generated blog indexes and variable-drive
     feed_url: string,
     items: Array<{ id: string, url: string, title: string, date_published: string, content_html: string }>
   }
-  assert.equal(feed.version, 'https://jsonfeed.org/version/1')
+  assert.equal(feed.version, 'https://jsonfeed.org/version/1.1')
   assert.equal(feed.home_page_url, 'https://bret.io')
   assert.equal(feed.feed_url, 'https://bret.io/feed.json')
   assert.equal(feed.items.length, 10)
@@ -152,6 +152,8 @@ test('builds homepage, feeds, sitemap, generated blog indexes and variable-drive
   const feedXml = await build.readOutput('feed.xml')
   assert.equal(await build.readOutput('atom.xml'), feedXml, 'Atom endpoints serve the same feed')
   assert.match(feedXml, /<feed xmlns="http:\/\/www\.w3\.org\/2005\/Atom">/)
+  assert.match(feedXml, /<id>https:\/\/bret\.io\/feed\.xml<\/id>/)
+  assert.match(feedXml, /<link rel="self" type="application\/atom\+xml" href="https:\/\/bret\.io\/feed\.xml"/)
   const entries = [...feedXml.matchAll(/<entry>([\s\S]*?)<\/entry>/g)].map(match => match[1]!)
   assert.equal(entries.length, feed.items.length)
   for (const [index, entry] of entries.entries()) {
@@ -162,10 +164,7 @@ test('builds homepage, feeds, sitemap, generated blog indexes and variable-drive
     assert.equal(capture(entry, /<published>([^<]+)<\/published>/, 'Atom entry has a publish date'), item.date_published)
     assert.equal(capture(entry, /<updated>([^<]+)<\/updated>/, 'Atom entry has an update date'), item.date_published)
     const content = capture(entry, /<content type="html">([\s\S]*?)<\/content>/, 'Atom entry has HTML content')
-    const html = content.startsWith('<![CDATA[')
-      ? content.replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1')
-      : decodeXml(content)
-    assert.equal(html, item.content_html, `${item.url} has the same content in JSON and Atom`)
+    assert.equal(decodeXml(content), item.content_html, `${item.url} has the same content in JSON and Atom`)
   }
 
   for (const [legacyOutput, canonicalOutput, canonicalUrl] of movedPages) {

@@ -1,7 +1,8 @@
-/** @import { JsonFeed } from 'jsonfeed-to-atom' */
+/** @import { JSONFeed } from 'jsonfeed-to-rss/types.js' */
 
 import test from 'node:test'
 import assert from 'node:assert/strict'
+import { create } from 'xmlbuilder2'
 import feedsTemplate, { absoluteHtmlUrls } from './feeds.template.js'
 
 const baseUrl = 'https://bret.io/blog/2026/example/'
@@ -66,7 +67,7 @@ test('JSON and Atom feeds receive absolute article content without changing the 
     publishDate: '2026-01-01T00:00:00.000Z',
     title: 'Example',
     draft: false,
-    contentHtml: '<p><img src="./img/example.jpg"></p>'
+    contentHtml: '<p><img src="./img/example.jpg"> &amp; ]]></p>'
   }
   for (const siteUrl of ['https://bret.io', 'https://bret.io/']) {
     const outputs = []
@@ -99,16 +100,20 @@ test('JSON and Atom feeds receive absolute article content without changing the 
     assert.deepEqual(outputs.map(output => output.outputName), ['feed.json', 'feed.xml', 'atom.xml'])
     const [json, atom, atomAlias] = outputs
     assert.ok(json && atom && atomAlias)
-    /** @type {JsonFeed} */
+    /** @type {JSONFeed} */
     const feed = JSON.parse(json.content)
     const [item] = feed.items
     assert.ok(item)
     assert.equal(feed.feed_url, 'https://bret.io/feed.json')
     assert.equal(item.url, baseUrl)
     assert.equal(item.id, `${baseUrl}#${post.publishDate}`)
-    assert.equal(item.content_html, `<p><img src="${baseUrl}img/example.jpg"></p>`)
-    assert.ok(atom.content.includes(`${baseUrl}img/example.jpg`))
+    assert.deepEqual(feed.authors, [{ name: 'Bret', url: 'https://bret.io', avatar: 'https://bret.io/avatar.png' }])
+    assert.equal(feed.author, undefined)
+    assert.equal(item.content_html, `<p><img src="${baseUrl}img/example.jpg"> &amp; ]]></p>`)
+    const atomFeed = create(atom.content).root()
+    assert.equal(atomFeed.find(({ node }) => node.nodeName === 'content', false, true)?.node.textContent, item.content_html)
+    assert.equal(atomFeed.find(({ node }) => node.nodeName === 'name', false, true)?.node.textContent, 'Bret')
     assert.equal(atom.content, atomAlias.content)
-    assert.equal(post.contentHtml, '<p><img src="./img/example.jpg"></p>')
+    assert.equal(post.contentHtml, '<p><img src="./img/example.jpg"> &amp; ]]></p>')
   }
 })

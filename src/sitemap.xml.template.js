@@ -1,4 +1,4 @@
-import builder from 'xmlbuilder'
+import { create } from 'xmlbuilder2'
 
 /** @import { DataDeps, AsyncTemplateFunction } from '@domstack/static/types.js' */
 /** @import { SitemapData } from './global.data.js' */
@@ -32,6 +32,5 @@ export default async ({
       }))
     }
   }
-  const feed = builder.create(sitemapObj, { encoding: 'utf-8' })
-  return feed.end({ pretty: true, allowEmpty: false })
+  return create({ encoding: 'utf-8' }, sitemapObj).end({ prettyPrint: true })
 }
