@@ -29,7 +29,6 @@ import { renderBlogIndexList } from './components/blog-index-list/index.js'
  *   redirects: PageRedirect[],
  *   recentBlogPosts: BlogPost[],
  *   blogPostsHtml: string,
- *   steamMachineUpgrade: BlogPost | null,
  *   feedPosts: FeedPost[],
  *   sitemapUrls: string[]
  * }} GlobalData
@@ -219,7 +218,6 @@ export default async function globalData ({ pages, previousState, changes, setSt
     feedPosts,
     sitemapUrls,
     recentBlogPosts: blogPosts.slice(0, 5),
-    steamMachineUpgrade: blogPosts.find(post => post.url === '/blog/2026/you-can-just-upgrade-your-diy-steam-machine/') ?? null,
     blogPostsHtml: renderBlogIndexList(blogPosts.slice(0, 5), { more: true })
   }
 }
