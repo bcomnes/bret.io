@@ -79,7 +79,7 @@
     "mermaid": "^13.0.0",
     "photoswipe": "^5.4.4",
     "photoswipe-dynamic-caption-plugin": "^1.2.7",
-    "three": "^0.187.0"
+    "three": "^0.188.0"
   },
   "allowScripts": {
     "esbuild@0.28.2": true,
