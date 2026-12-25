@@ -47,7 +47,7 @@
     "@domstack/static": "12.6.2",
     "@playwright/test": "^1.65.1",
     "@types/masonry-layout": "^4.2.8",
-    "@types/three": "^0.187.0",
+    "@types/three": "^0.188.0",
     "@voxpelli/tsconfig": "^17.0.0",
     "async-neocities": "^5.0.1",
     "classnames": "^2.3.2",
@@ -79,7 +79,7 @@
     "mermaid": "^13.0.0",
     "photoswipe": "^5.4.4",
     "photoswipe-dynamic-caption-plugin": "^1.2.7",
-    "three": "^0.187.0"
+    "three": "^0.188.0"
   },
   "allowScripts": {
     "esbuild@0.28.2": true,

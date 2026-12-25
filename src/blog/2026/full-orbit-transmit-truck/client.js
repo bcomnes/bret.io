@@ -352,6 +352,7 @@ function createObject (definition, geometries, materials, textures) {
       object = new THREE.Group()
   }
 
+  // @ts-expect-error Not sure why this needs to be here
   object.uuid = definition.uuid
   if (definition.name) object.name = definition.name
   applyTransform(object, definition)
